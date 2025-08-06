@@ -1,0 +1,63 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice ",
+      "position": "Developer",
+      "salary": 5000,
+      "experience": 3,
+      "increment": 5,
+      "attendance": [
+        {
+          "month": "2025-07",
+          "daysPresent": 22
+        },
+        {
+          "month": "2025-08",
+          "daysPresent": 20
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Smith",
+      "position": "Designer",
+      "salary": 4500,
+      "experience": 2,
+      "increment": 3,
+      "attendance": [
+        {
+          "month": "2025-08",
+          "daysPresent": 18
+        }
+      ]
+    },
+    {
+      "attendance": [
+        {
+          "month": "2025-08",
+          "daysPresent": 20
+        },
+        {
+          "month": "2025-07",
+          "daysPresent": 19
+        }
+      ],
+      "name": "Rakeshkumar",
+      "position": "Developer",
+      "salary": 5000,
+      "experience": 0,
+      "increment": 2,
+      "id": 3
+    },
+    {
+      "attendance": [],
+      "name": "Sam",
+      "position": "developer",
+      "salary": 0,
+      "experience": 0,
+      "increment": 0,
+      "id": 4
+    }
+  ]
+}
